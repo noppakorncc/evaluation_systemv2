@@ -1,0 +1,352 @@
+<mxfile host="app.diagrams.net" modified="2026-12-15T00:00:00.000Z" agent="opencode" version="24.7.17" type="device">
+  <diagram id="UI Dashboard" name="UI Dashboard">
+    <mxGraphModel dx="1200" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="820" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="bg" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b3b3b3;fillColor=#f5f7fa;strokeColor=#f5f7fa;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="1200" height="820" as="geometry" />
+        </mxCell>
+        <mxCell id="sidebar" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b3b3b3;fillColor=#1f2d3d;strokeColor=#1f2d3d;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="232" height="820" as="geometry" />
+        </mxCell>
+        <mxCell id="logo" value="EvalSystem" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=15;fontStyle=1;fontColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="20" y="24" width="192" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="role" value="ระบบประเมินบุคลากร" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=8.5;fontColor=#9fb3c8;align=left;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="20" y="56" width="192" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="menu_act0" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b3b3b3;fillColor=#32455c;strokeColor=#32455c;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="12" y="104" width="208" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="menu0" value="ภาพรวม" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=10;fontColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="104" width="180" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="menu1" value="รอบประเมิน" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=10;fontColor=#c3cfdd;align=left;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="148" width="180" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="menu2" value="หัวข้อ / ตัวชี้วัด" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=10;fontColor=#c3cfdd;align=left;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="192" width="180" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="menu3" value="ผู้ใช้งาน" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=10;fontColor=#c3cfdd;align=left;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="236" width="180" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="menu4" value="การมอบหมาย" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=10;fontColor=#c3cfdd;align=left;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="280" width="180" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="menu5" value="รายงาน" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=10;fontColor=#c3cfdd;align=left;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="28" y="324" width="180" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="topbar" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b3b3b3;fillColor=#ffffff;strokeColor=#e5e9ef;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="232" y="0" width="968" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="page_title" value="ภาพรวมระบบ" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=16;fontStyle=1;fontColor=#1a1a1a;align=left;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="264" y="18" width="560" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="user" value="ผู้ดูแลระบบ · ฝ่ายบุคลากร" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=9.5;fontColor=#5b6b7f;align=right;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="820" y="20" width="238" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="avatar" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b3b3b3;fillColor=#dae8fc;strokeColor=#b9d3f2;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1078" y="16" width="32" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="avatar_t" value="A" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=11;fontStyle=1;fontColor=#2f6fed;align=center;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="1078" y="16" width="32" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="kpi0" value="" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d7dee8;fillColor=#ffffff;strokeColor=#dfe3e8;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="264" y="88" width="218" height="104" as="geometry" />
+        </mxCell>
+        <mxCell id="kpi0_bar" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b3b3b3;fillColor=#2f6fed;strokeColor=#2f6fed;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="264" y="88" width="5" height="104" as="geometry" />
+        </mxCell>
+        <mxCell id="kpi0_t" value="รอบประเมินที่เปิด" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=9.5;fontColor=#6b7a90;align=left;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="284" y="100" width="180" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="kpi0_v" value="3" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=24;fontStyle=1;fontColor=#1a1a1a;align=left;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="284" y="122" width="120" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="kpi0_s" value="จากทั้งหมด 5 รอบ" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=8.5;fontColor=#7b8aa0;align=left;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="284" y="162" width="180" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="kpi1" value="" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d7dee8;fillColor=#ffffff;strokeColor=#dfe3e8;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="499" y="88" width="218" height="104" as="geometry" />
+        </mxCell>
+        <mxCell id="kpi1_bar" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b3b3b3;fillColor=#2f9d8f;strokeColor=#2f9d8f;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="499" y="88" width="5" height="104" as="geometry" />
+        </mxCell>
+        <mxCell id="kpi1_t" value="ผู้รับการประเมิน" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=9.5;fontColor=#6b7a90;align=left;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="519" y="100" width="180" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="kpi1_v" value="48" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=24;fontStyle=1;fontColor=#1a1a1a;align=left;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="519" y="122" width="120" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="kpi1_s" value="+6 คนในรอบนี้" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=8.5;fontColor=#7b8aa0;align=left;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="519" y="162" width="180" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="kpi2" value="" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d7dee8;fillColor=#ffffff;strokeColor=#dfe3e8;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="734" y="88" width="218" height="104" as="geometry" />
+        </mxCell>
+        <mxCell id="kpi2_bar" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b3b3b3;fillColor=#7a6ff0;strokeColor=#7a6ff0;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="734" y="88" width="5" height="104" as="geometry" />
+        </mxCell>
+        <mxCell id="kpi2_t" value="กรรมการผู้ประเมิน" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=9.5;fontColor=#6b7a90;align=left;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="754" y="100" width="180" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="kpi2_v" value="12" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=24;fontStyle=1;fontColor=#1a1a1a;align=left;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="754" y="122" width="120" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="kpi2_s" value="ครบทุกคน" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=8.5;fontColor=#7b8aa0;align=left;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="754" y="162" width="180" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="kpi3" value="" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d7dee8;fillColor=#ffffff;strokeColor=#dfe3e8;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="969" y="88" width="218" height="104" as="geometry" />
+        </mxCell>
+        <mxCell id="kpi3_bar" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b3b3b3;fillColor=#b7791f;strokeColor=#b7791f;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="969" y="88" width="5" height="104" as="geometry" />
+        </mxCell>
+        <mxCell id="kpi3_t" value="รอตรวจ / รอส่ง" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=9.5;fontColor=#6b7a90;align=left;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="989" y="100" width="180" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="kpi3_v" value="7" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=24;fontStyle=1;fontColor=#1a1a1a;align=left;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="989" y="122" width="120" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="kpi3_s" value="ต้องติดตาม" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=8.5;fontColor=#7b8aa0;align=left;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="989" y="162" width="180" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="chart" value="" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d7dee8;fillColor=#ffffff;strokeColor=#dfe3e8;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="264" y="212" width="560" height="310" as="geometry" />
+        </mxCell>
+        <mxCell id="chart_t" value="คะแนนเฉลี่ยรายรอบ" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=12;fontStyle=1;fontColor=#1a1a1a;align=left;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="288" y="228" width="300" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="chart_s" value="คะแนนรวมถ่วงน้ำหนัก (เต็ม 100)" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=8.5;fontColor=#6b7a90;align=left;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="288" y="254" width="300" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="leg" value="ปี 2569" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=8.5;fontColor=#6b7a90;align=right;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="700" y="230" width="100" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="grid300" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b3b3b3;fillColor=#eef2f7;strokeColor=#eef2f7;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="330" y="300" width="460" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="grid360" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b3b3b3;fillColor=#eef2f7;strokeColor=#eef2f7;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="330" y="360" width="460" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="grid420" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b3b3b3;fillColor=#eef2f7;strokeColor=#eef2f7;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="330" y="420" width="460" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="bar0" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b3b3b3;fillColor=#2f6fed;strokeColor=#2f6fed;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="344" y="383.9" width="42" height="86.1" as="geometry" />
+        </mxCell>
+        <mxCell id="barv0" value="42" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=8;fontColor=#42546b;align=center;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="344" y="363.9" width="42" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="barl0" value="ม.ค." style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=8;fontColor=#6b7a90;align=center;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="344" y="478" width="42" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="bar1" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b3b3b3;fillColor=#2f6fed;strokeColor=#2f6fed;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="418" y="357.25" width="42" height="112.75" as="geometry" />
+        </mxCell>
+        <mxCell id="barv1" value="55" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=8;fontColor=#42546b;align=center;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="418" y="337.25" width="42" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="barl1" value="ก.พ." style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=8;fontColor=#6b7a90;align=center;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="418" y="478" width="42" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="bar2" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b3b3b3;fillColor=#2f6fed;strokeColor=#2f6fed;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="492" y="344.95" width="42" height="125.05" as="geometry" />
+        </mxCell>
+        <mxCell id="barv2" value="61" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=8;fontColor=#42546b;align=center;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="492" y="324.95" width="42" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="barl2" value="มี.ค." style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=8;fontColor=#6b7a90;align=center;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="492" y="478" width="42" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="bar3" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b3b3b3;fillColor=#2f6fed;strokeColor=#2f6fed;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="566" y="351.1" width="42" height="118.9" as="geometry" />
+        </mxCell>
+        <mxCell id="barv3" value="58" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=8;fontColor=#42546b;align=center;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="566" y="331.1" width="42" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="barl3" value="เม.ย." style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=8;fontColor=#6b7a90;align=center;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="566" y="478" width="42" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="bar4" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b3b3b3;fillColor=#2f6fed;strokeColor=#2f6fed;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="640" y="322.4" width="42" height="147.6" as="geometry" />
+        </mxCell>
+        <mxCell id="barv4" value="72" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=8;fontColor=#42546b;align=center;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="640" y="302.4" width="42" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="barl4" value="พ.ค." style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=8;fontColor=#6b7a90;align=center;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="640" y="478" width="42" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="bar5" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b3b3b3;fillColor=#1f4fb8;strokeColor=#1f4fb8;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="714" y="310.1" width="42" height="159.9" as="geometry" />
+        </mxCell>
+        <mxCell id="barv5" value="78" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=8;fontColor=#42546b;align=center;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="714" y="290.1" width="42" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="barl5" value="มิ.ย." style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=8;fontColor=#6b7a90;align=center;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="714" y="478" width="42" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="axis" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b3b3b3;fillColor=#c9d2de;strokeColor=#c9d2de;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="330" y="470" width="460" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="status" value="" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d7dee8;fillColor=#ffffff;strokeColor=#dfe3e8;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="848" y="212" width="338" height="310" as="geometry" />
+        </mxCell>
+        <mxCell id="status_t" value="สัดส่วนสถานะการประเมิน" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=12;fontStyle=1;fontColor=#1a1a1a;align=left;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="872" y="228" width="280" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="lg0_d" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b3b3b3;fillColor=#1f9d61;strokeColor=#1f9d61;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="872" y="278" width="10" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="lg0_n" value="เสร็จสิ้น" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=9.5;fontColor=#1a1a1a;align=left;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="892" y="272" width="160" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="lg0_c" value="18 ราย" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=9.5;fontStyle=1;fontColor=#1a1a1a;align=right;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="1080" y="272" width="70" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="lg1_d" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b3b3b3;fillColor=#2f6fed;strokeColor=#2f6fed;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="872" y="312" width="10" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="lg1_n" value="กำลังประเมิน" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=9.5;fontColor=#1a1a1a;align=left;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="892" y="306" width="160" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="lg1_c" value="12 ราย" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=9.5;fontStyle=1;fontColor=#1a1a1a;align=right;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="1080" y="306" width="70" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="lg2_d" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b3b3b3;fillColor=#9aa8ba;strokeColor=#9aa8ba;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="872" y="346" width="10" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="lg2_n" value="ยังไม่เริ่ม" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=9.5;fontColor=#1a1a1a;align=left;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="892" y="340" width="160" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="lg2_c" value="8 ราย" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=9.5;fontStyle=1;fontColor=#1a1a1a;align=right;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="1080" y="340" width="70" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="lg3_d" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b3b3b3;fillColor=#b7791f;strokeColor=#b7791f;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="872" y="380" width="10" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="lg3_n" value="รอตรวจ" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=9.5;fontColor=#1a1a1a;align=left;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="892" y="374" width="160" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="lg3_c" value="7 ราย" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=9.5;fontStyle=1;fontColor=#1a1a1a;align=right;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="1080" y="374" width="70" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="stack" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b3b3b3;fillColor=#e9edf2;strokeColor=#e9edf2;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="872" y="428" width="290" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="seg0" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b3b3b3;fillColor=#1f9d61;strokeColor=#1f9d61;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="872" y="428" width="118" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="seg1" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b3b3b3;fillColor=#2f6fed;strokeColor=#2f6fed;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="990" y="428" width="79" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="seg2" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b3b3b3;fillColor=#c3ced9;strokeColor=#c3ced9;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1069" y="428" width="52" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="seg3" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b3b3b3;fillColor=#b7791f;strokeColor=#b7791f;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1121" y="428" width="41" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="stack_note" value="รวม 45 รายการในรอบปัจจุบัน" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=8.5;fontColor=#6b7a90;align=left;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="872" y="456" width="290" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="alert" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b3b3b3;fillColor=#f7f9fc;strokeColor=#f7f9fc;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="872" y="486" width="290" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="alert_t" value="7 รายการยังไม่ส่งผล — ควรติดตาม" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=8.5;fontColor=#b7791f;align=left;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="878" y="486" width="280" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="recent" value="" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d7dee8;fillColor=#ffffff;strokeColor=#dfe3e8;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="264" y="546" width="922" height="246" as="geometry" />
+        </mxCell>
+        <mxCell id="recent_t" value="รอบประเมินล่าสุด" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=12;fontStyle=1;fontColor=#1a1a1a;align=left;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="288" y="562" width="320" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="recent_link" value="ดูทั้งหมด" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=8.5;fontColor=#2f6fed;align=right;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="1090" y="566" width="72" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl_bg" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b3b3b3;fillColor=#ffffff;strokeColor=#dfe3e8;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="288" y="600" width="874" height="148" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl_hdr" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b3b3b3;fillColor=#eef2f7;strokeColor=#dfe3e8;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="288" y="600" width="874" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl_h0" value="ชื่อรอบประเมิน" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=8.8;fontStyle=1;fontColor=#42546b;align=left;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="300" y="600" width="254" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl_h1" value="ช่วงเวลา" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=8.8;fontStyle=1;fontColor=#42546b;align=left;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="570" y="600" width="184" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl_h2" value="ผู้รับการประเมิน" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=8.8;fontStyle=1;fontColor=#42546b;align=left;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="770" y="600" width="124" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl_h3" value="สถานะ" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=8.8;fontStyle=1;fontColor=#42546b;align=left;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="910" y="600" width="114" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl_h4" value="ความคืบหน้า" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=8.8;fontStyle=1;fontColor=#42546b;align=left;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="1040" y="600" width="118" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl_c00" value="รอบประเมินประจำปี 2569" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=8.8;fontColor=#1a1a1a;align=left;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="300" y="634" width="254" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl_c01" value="1 ธ.ค. – 31 ธ.ค. 2569" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=8.8;fontColor=#1a1a1a;align=left;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="570" y="634" width="184" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl_c02" value="48 คน" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=8.8;fontColor=#1a1a1a;align=left;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="770" y="634" width="124" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl_c03_bg" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b3b3b3;fillColor=#fdf3e1;strokeColor=#fdf3e1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="908" y="642" width="84" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl_c03_txt" value="กำลังประเมิน" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=8.5;fontStyle=1;fontColor=#b7791f;align=center;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="908" y="642" width="84" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl_c04" value="62%" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=8.8;fontColor=#1a1a1a;align=left;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="1040" y="634" width="118" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl_line1" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b3b3b3;fillColor=#e9edf2;strokeColor=#e9edf2;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="288" y="672" width="874" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl_c10" value="รอบประเมินทดลองระบบ" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=8.8;fontColor=#1a1a1a;align=left;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="300" y="672" width="254" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl_c11" value="1 พ.ย. – 15 พ.ย. 2569" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=8.8;fontColor=#1a1a1a;align=left;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="570" y="672" width="184" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl_c12" value="12 คน" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=8.8;fontColor=#1a1a1a;align=left;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="770" y="672" width="124" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl_c13_bg" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b3b3b3;fillColor=#e6f4ec;strokeColor=#e6f4ec;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="908" y="680" width="84" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl_c13_txt" value="เสร็จสิ้น" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=8.5;fontStyle=1;fontColor=#1f9d61;align=center;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="908" y="680" width="84" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl_c14" value="100%" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=8.8;fontColor=#1a1a1a;align=left;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="1040" y="672" width="118" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl_line2" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b3b3b3;fillColor=#e9edf2;strokeColor=#e9edf2;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="288" y="710" width="874" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl_c20" value="รอบประเมินภาคเรียนที่ 2" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=8.8;fontColor=#1a1a1a;align=left;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="300" y="710" width="254" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl_c21" value="1 ม.ค. – 28 ก.พ. 2570" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=8.8;fontColor=#1a1a1a;align=left;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="570" y="710" width="184" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl_c22" value="48 คน" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=8.8;fontColor=#1a1a1a;align=left;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="770" y="710" width="124" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl_c23_bg" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b3b3b3;fillColor=#eef2f7;strokeColor=#eef2f7;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="908" y="718" width="84" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl_c23_txt" value="ยังไม่เริ่ม" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=8.5;fontStyle=1;fontColor=#5b6b7f;align=center;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="908" y="718" width="84" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl_c24" value="0%" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=none;fillColor=none;fontSize=8.8;fontColor=#1a1a1a;align=left;verticalAlign=middle;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="1040" y="710" width="118" height="38" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

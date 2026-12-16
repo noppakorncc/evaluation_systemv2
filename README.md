@@ -72,6 +72,13 @@ docker compose up -d --build
 | PUT | `/api/assessments/:id/score` | evaluator เจ้าของ |
 | POST | `/api/assessments/:id/submit` | evaluator เจ้าของ |
 
+## เอกสารออกแบบ
+
+- ผังงาน 5 ผัง, ERD และ UI Template 5 หน้าจอ: [`docs/design/`](docs/design/)
+- ไฟล์รวมทุกผังสำหรับ Draw.io: [`docs/design/designs-all.drawio`](docs/design/designs-all.drawio)
+- API Design 30 endpoints พร้อมตัวอย่าง request/response: [`docs/design/api-design.md`](docs/design/api-design.md)
+- รายงานสถานะและแผนเก็บคะแนน: [`รายงานสถานะโปรเจกต์_รายการ57.md`](รายงานสถานะโปรเจกต์_รายการ57.md)
+
 ## กติกาการให้คะแนน
 
 - ให้คะแนนได้เฉพาะแบบประเมินสถานะ `draft` และรอบต้องเปิดอยู่
